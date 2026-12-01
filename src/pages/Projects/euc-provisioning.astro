@@ -1,0 +1,1155 @@
+
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Footer from '../../components/Footer.astro';
+import Header from '../../components/Header.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title={`EUC Provisioning Tool | ${SITE_TITLE}`}
+			description="A personal project exploring Windows laptop provisioning automation with PowerShell."
+		/>
+	</head>
+
+	<body>
+		<Header />
+
+		<main class="project-page">
+
+			<!-- BACK LINK -->
+			<a href="/projects" class="back-link">
+				<span>←</span> BACK TO PROJECTS
+			</a>
+
+			<!-- HERO -->
+			<section class="project-hero">
+
+				<div class="eyebrow">
+					<span class="dot"></span>
+					PROJECT_SPOTLIGHT / 001
+				</div>
+
+				<div class="hero-top">
+					<div>
+						<span class="project-status">
+							<span class="dot"></span>
+							ACTIVE DEVELOPMENT
+						</span>
+					</div>
+				</div>
+
+				<h1>
+					EUC Provisioning
+					<span>Tool.</span>
+				</h1>
+
+				<p class="hero-description">
+					Exploring how repetitive laptop provisioning tasks can
+					be automated using PowerShell — creating a more
+					consistent, repeatable and efficient device build process.
+				</p>
+
+				<div class="hero-tags">
+					<span>POWERSHELL</span>
+					<span>WINDOWS</span>
+					<span>AUTOMATION</span>
+					<span>EUC</span>
+				</div>
+
+			</section>
+
+			<!-- TERMINAL VISUAL -->
+			<section class="terminal-section">
+
+				<div class="terminal-window">
+
+					<div class="terminal-header">
+						<div class="terminal-buttons">
+							<span></span>
+							<span></span>
+							<span></span>
+						</div>
+
+						<small>provisioning.ps1</small>
+
+						<span class="terminal-label">POWERSHELL</span>
+					</div>
+
+					<div class="terminal-body">
+
+						<p>
+							<span class="green">PS&gt;</span>
+							Initialising build sequence...
+						</p>
+
+						<p class="success">
+							<span>✓</span> Device identification
+						</p>
+
+						<p class="success">
+							<span>✓</span> Hostname configuration
+						</p>
+
+						<p class="success">
+							<span>✓</span> System update workflow
+						</p>
+
+						<p class="success">
+							<span>✓</span> Driver automation
+						</p>
+
+						<p class="success">
+							<span>✓</span> Post-build checks
+						</p>
+
+						<p class="terminal-prompt">
+							<span class="green">PS&gt;</span>
+							<span class="cursor"></span>
+						</p>
+
+					</div>
+
+				</div>
+
+				<div class="terminal-caption">
+					<span>BUILD_SEQUENCE</span>
+					<span>STATUS: EXPERIMENTAL</span>
+				</div>
+
+			</section>
+
+			<!-- OVERVIEW -->
+			<section class="project-overview">
+
+				<div class="overview-intro">
+					<div class="section-label">
+						<span class="dot"></span>
+						01 / OVERVIEW
+					</div>
+
+					<h2>Making laptop builds <span>smarter.</span></h2>
+
+					<p>
+						A personal automation project exploring how PowerShell
+						can simplify, standardise and improve the laptop
+						provisioning process.
+					</p>
+				</div>
+
+				<div class="overview-content">
+
+					<div class="overview-block">
+						<span class="overview-number">01 / PROBLEM</span>
+						<h3>Repetitive manual processes.</h3>
+						<p>Device provisioning involves multiple repetitive tasks, from configuration and updates to driver installation and final checks.</p>
+					</div>
+
+					<div class="overview-block">
+						<span class="overview-number">02 / OBJECTIVE</span>
+						<h3>Consistency through automation.</h3>
+						<p>Reduce manual intervention, minimise missed steps and create a more consistent approach to preparing devices for deployment.</p>
+					</div>
+
+					<div class="overview-block">
+						<span class="overview-number">03 / APPROACH</span>
+						<h3>A guided build workflow.</h3>
+						<p>Use PowerShell to orchestrate device configuration, system updates, driver updates, application installation and validation.</p>
+					</div>
+				</div>
+
+			</section>
+
+
+			<!-- WORKFLOW -->
+					<section class="workflow-section">
+
+				<div class="section-label">
+					02 / WORKFLOW
+				</div>
+
+				<h2>From device to deployment.</h2>
+
+				<div class="workflow-grid">
+
+					<div class="workflow-card">
+						<div class="workflow-number">01</div>
+						<div class="workflow-icon">01</div>
+						<h3>Device identification</h3>
+						<p>
+							Collecting the information needed to identify
+							the device and apply the correct naming format.
+						</p>
+					</div>
+
+					<div class="workflow-card">
+						<div class="workflow-number">02</div>
+						<div class="workflow-icon">02</div>
+						<h3>Configuration</h3>
+						<p>
+							Preparing device configuration and ensuring
+							essential naming and setup steps are completed.
+						</p>
+					</div>
+
+					<div class="workflow-card">
+						<div class="workflow-number">03</div>
+						<div class="workflow-icon">03</div>
+						<h3>Updates</h3>
+						<p>
+							Exploring automation of operating system,
+							driver and firmware update processes.
+						</p>
+					</div>
+
+					<div class="workflow-card">
+						<div class="workflow-number">04</div>
+						<div class="workflow-icon">04</div>
+						<h3>Verification</h3>
+						<p>
+							Checking that key stages have completed
+							successfully before the device moves forward.
+						</p>
+					</div>
+
+				</div>
+
+			</section>
+
+			<!-- FEATURES -->
+			<section class="content-section">
+
+				<div class="section-label">
+					03 / AUTOMATION FOCUS
+				</div>
+
+				<h2>Built around the process.</h2>
+
+				<div class="feature-grid">
+
+					<div class="feature-card">
+						<span class="feature-index">A</span>
+						<h3>Device naming</h3>
+						<p>
+							Consistent hostname generation using device
+							identification information.
+						</p>
+					</div>
+
+					<div class="feature-card">
+						<span class="feature-index">B</span>
+						<h3>Restart handling</h3>
+						<p>
+							Investigating how a workflow can continue
+							after a required system restart.
+						</p>
+					</div>
+
+					<div class="feature-card">
+						<span class="feature-index">C</span>
+						<h3>Update automation</h3>
+						<p>
+							Reducing manual intervention during operating
+							system and driver update stages.
+						</p>
+					</div>
+
+					<div class="feature-card">
+						<span class="feature-index">D</span>
+						<h3>Progress tracking</h3>
+						<p>
+							Providing clear feedback, logging and visibility
+							throughout the build process.
+						</p>
+					</div>
+
+				</div>
+
+			</section>
+
+			<!-- TECH STACK -->
+			<section class="tech-section">
+
+				<div class="section-label">
+					04 / TECHNOLOGY
+				</div>
+
+				<div class="tech-layout">
+
+					<div>
+						<h2>Tools of the trade.</h2>
+						<p>
+							Using familiar Windows administration tools
+							and scripting to explore what's possible.
+						</p>
+					</div>
+
+					<div class="tech-list">
+						<div>
+							<span>01</span>
+							<strong>PowerShell</strong>
+							<small>Automation & scripting</small>
+						</div>
+
+						<div>
+							<span>02</span>
+							<strong>Windows</strong>
+							<small>Operating system</small>
+						</div>
+
+						<div>
+							<span>03</span>
+							<strong>Driver tooling</strong>
+							<small>Updates & device maintenance</small>
+						</div>
+
+						<div>
+							<span>04</span>
+							<strong>Windows tooling</strong>
+							<small>Configuration & deployment</small>
+						</div>
+					</div>
+
+				</div>
+
+			</section>
+
+			<!-- CHALLENGES -->
+			<section class="content-section">
+
+				<div class="section-label">
+					05 / CURRENT CHALLENGES
+				</div>
+
+				<h2>Making automation reliable.</h2>
+
+				<p class="section-copy">
+					Automation isn't just about making something run.
+					It needs to be predictable, recoverable and capable
+					of handling the unexpected.
+				</p>
+
+				<div class="challenge-list">
+
+					<div class="challenge">
+						<span class="challenge-number">01</span>
+						<div>
+							<h3>Restart recovery</h3>
+							<p>
+								Ensuring the workflow can resume correctly
+								after a restart without losing its progress.
+							</p>
+						</div>
+					</div>
+
+					<div class="challenge">
+						<span class="challenge-number">02</span>
+						<div>
+							<h3>Error handling</h3>
+							<p>
+								Identifying failed steps and preventing
+								the process from continuing when it
+								shouldn't.
+							</p>
+						</div>
+					</div>
+
+					<div class="challenge">
+						<span class="challenge-number">03</span>
+						<div>
+							<h3>Consistency</h3>
+							<p>
+								Building a workflow that behaves the same
+								way across different devices and scenarios.
+							</p>
+						</div>
+					</div>
+
+				</div>
+
+			</section>
+
+			<!-- FUTURE -->
+			<section class="future-section">
+
+				<div class="section-label">
+					06 / WHAT'S NEXT
+				</div>
+
+				<h2>
+					Still a work
+					<span>in progress.</span>
+				</h2>
+
+				<p>
+					The project is evolving through testing, refinement
+					and experimentation. The next step is improving
+					reliability, expanding automation and making the
+					workflow easier to maintain.
+				</p>
+
+				<div class="future-status">
+					<span class="dot"></span>
+					ACTIVE DEVELOPMENT
+				</div>
+
+			</section>
+
+			<!-- FOOTER NAV -->
+			<div class="project-end">
+
+				<div>
+					<span class="section-label">END_OF_PROJECT_001</span>
+					<h3>More projects coming.</h3>
+				</div>
+
+				<a href="/projects" class="back-button">
+					Back to all projects
+					<span>↗</span>
+				</a>
+
+			</div>
+
+		</main>
+
+		<Footer />
+	</body>
+</html>
+
+<style>
+	:global(body) {
+		background: #0a100e !important;
+		color: #e7eee8 !important;
+	}
+
+	.project-page {
+		max-width: 1450px;
+		margin: 0 auto;
+		padding: 70px 6% 120px;
+	}
+
+	.project-page h1,
+	.project-page h2,
+	.project-page h3 {
+		color: #e7eee8 !important;
+	}
+
+	.back-link {
+		display: inline-flex;
+		gap: 12px;
+		align-items: center;
+		color: #8b9d91;
+		text-decoration: none;
+		font-family: monospace;
+		font-size: 12px;
+		letter-spacing: 1.5px;
+		margin-bottom: 70px;
+		transition: color 0.2s ease;
+	}
+
+	.back-link:hover {
+		color: #b8f35a;
+	}
+
+	.back-link span {
+		font-size: 18px;
+	}
+
+	.eyebrow,
+	.section-label,
+	.project-status,
+	.hero-tags,
+	.terminal-caption,
+	.workflow-number,
+	.feature-index,
+	.challenge-number,
+	.future-status {
+		font-family: monospace;
+		letter-spacing: 1.5px;
+		font-size: 12px;
+	}
+
+	.eyebrow,
+	.section-label {
+		color: #8fa398;
+	}
+
+	.eyebrow {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+	}
+
+	.dot {
+		width: 8px;
+		height: 8px;
+		display: inline-block;
+		border-radius: 50%;
+		background: #b8f35a;
+		box-shadow: 0 0 12px #b8f35a44;
+		flex-shrink: 0;
+	}
+
+	.project-hero {
+		padding: 30px 0 85px;
+		max-width: 1100px;
+	}
+
+	.project-status {
+		display: inline-flex;
+		align-items: center;
+		gap: 9px;
+		color: #b8f35a;
+		margin-top: 35px;
+	}
+
+	.project-status .dot {
+		width: 6px;
+		height: 6px;
+	}
+
+	.project-hero h1 {
+		font-size: clamp(56px, 8vw, 115px);
+		line-height: 0.98;
+		letter-spacing: -5px;
+		font-weight: 750;
+		margin: 35px 0;
+	}
+
+	.project-hero h1 span {
+		display: block;
+		color: #b8f35a !important;
+	}
+
+	.hero-description {
+		max-width: 760px;
+		font-size: 19px;
+		line-height: 1.9;
+		color: #9ba9a0;
+	}
+
+	.hero-tags {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px;
+		margin-top: 35px;
+	}
+
+	.hero-tags span {
+		border: 1px solid #2b4032;
+		padding: 10px 13px;
+		color: #a4bd87;
+		border-radius: 4px;
+	}
+
+	/* TERMINAL */
+
+	.terminal-section {
+		margin-bottom: 110px;
+	}
+
+	.terminal-window {
+		background: #0d1712;
+		border: 1px solid #2b4032;
+		border-radius: 12px;
+		overflow: hidden;
+		max-width: 1000px;
+		box-shadow: 0 20px 80px #0003;
+	}
+
+	.terminal-header {
+		height: 55px;
+		background: #14221a;
+		border-bottom: 1px solid #293b2e;
+		display: flex;
+		align-items: center;
+		padding: 0 20px;
+		gap: 18px;
+	}
+
+	.terminal-buttons {
+		display: flex;
+		gap: 7px;
+	}
+
+	.terminal-buttons span {
+		width: 9px;
+		height: 9px;
+		border-radius: 50%;
+		background: #526357;
+	}
+
+	.terminal-header small {
+		font-family: monospace;
+		color: #849889;
+		font-size: 12px;
+	}
+
+	.terminal-label {
+		margin-left: auto;
+		font-family: monospace;
+		font-size: 11px;
+		color: #607567;
+		letter-spacing: 1px;
+	}
+
+	.terminal-body {
+		padding: 30px 35px;
+		font-family: monospace;
+		font-size: 14px;
+		line-height: 2.1;
+		color: #9aafa0;
+	}
+
+	.terminal-body p {
+		margin: 0 0 8px;
+	}
+
+	.green {
+		color: #b8f35a;
+	}
+
+	.success span {
+		color: #b8f35a;
+		margin-right: 8px;
+	}
+
+	.terminal-prompt {
+		margin-top: 18px !important;
+	}
+
+	.cursor {
+		display: inline-block;
+		width: 8px;
+		height: 16px;
+		background: #b8f35a;
+		vertical-align: middle;
+		animation: blink 1s step-end infinite;
+	}
+
+	@keyframes blink {
+		50% { opacity: 0; }
+	}
+
+	.terminal-caption {
+		max-width: 1000px;
+		display: flex;
+		justify-content: space-between;
+		margin-top: 15px;
+		color: #65796c;
+		font-size: 10px;
+	}
+
+	/* CONTENT SECTIONS */
+
+	.content-section,
+	.workflow-section,
+	.tech-section {
+		padding: 75px 0;
+		border-top: 1px solid #26352d;
+	}
+
+	.section-label {
+		margin-bottom: 25px;
+	}
+
+	.content-section h2,
+	.workflow-section h2,
+	.tech-section h2,
+	.future-section h2 {
+		font-size: clamp(32px, 4vw, 58px);
+		line-height: 1.1;
+		letter-spacing: -2px;
+		margin: 0 0 30px;
+	}
+
+	.content-section h2 span,
+	.future-section h2 span {
+		color: #b8f35a !important;
+		display: block;
+	}
+
+	.section-copy {
+		max-width: 850px;
+		font-size: 17px;
+		line-height: 1.9;
+		color: #9ba9a0;
+		margin-bottom: 20px;
+	}
+
+	/* WORKFLOW */
+
+	.workflow-grid {
+		display: grid;
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+		gap: 18px;
+		margin-top: 45px;
+	}
+
+	.workflow-card {
+		position: relative;
+		padding: 25px;
+		background: #101a15;
+		border: 1px solid #26372d;
+		border-radius: 10px;
+		min-height: 245px;
+		transition: border-color 0.2s ease, transform 0.2s ease;
+	}
+
+	.workflow-card:hover {
+		border-color: #678d3b;
+		transform: translateY(-3px);
+	}
+
+	.workflow-number {
+		position: absolute;
+		top: 24px;
+		right: 24px;
+		color: #526658;
+	}
+
+	.workflow-icon {
+		width: 42px;
+		height: 42px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border: 1px solid #49633a;
+		border-radius: 8px;
+		color: #b8f35a;
+		font-family: monospace;
+		margin-bottom: 25px;
+		background: #142019;
+	}
+
+	.workflow-card h3 {
+		font-size: 18px;
+		margin-bottom: 12px;
+	}
+
+	.workflow-card p {
+		color: #899a8e;
+		font-size: 14px;
+		line-height: 1.8;
+	}
+
+	/* FEATURES */
+
+	.feature-grid {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 15px;
+		margin-top: 40px;
+	}
+
+	.feature-card {
+		background: #101a15;
+		border: 1px solid #26372d;
+		border-radius: 10px;
+		padding: 28px;
+	}
+
+	.feature-index {
+		color: #b8f35a;
+		display: block;
+		margin-bottom: 25px;
+	}
+
+	.feature-card h3 {
+		font-size: 20px;
+		margin-bottom: 12px;
+	}
+
+	.feature-card p {
+		color: #899a8e;
+		line-height: 1.8;
+		font-size: 14px;
+		max-width: 500px;
+	}
+
+	/* TECH STACK */
+
+	.tech-layout {
+		display: grid;
+		grid-template-columns: 0.8fr 1.2fr;
+		gap: 70px;
+		margin-top: 40px;
+	}
+
+	.tech-layout > div:first-child p {
+		color: #899a8e;
+		line-height: 1.8;
+		max-width: 450px;
+	}
+
+	.tech-list {
+		border-top: 1px solid #26372d;
+	}
+
+	.tech-list > div {
+		display: grid;
+		grid-template-columns: 45px 1fr 1fr;
+		align-items: center;
+		gap: 15px;
+		padding: 22px 0;
+		border-bottom: 1px solid #26372d;
+	}
+
+	.tech-list > div > span {
+		color: #6c8274;
+		font-family: monospace;
+		font-size: 12px;
+	}
+
+	.tech-list strong {
+		color: #dce8df;
+		font-size: 15px;
+		font-weight: 600;
+	}
+
+	.tech-list small {
+		color: #829388;
+		font-size: 13px;
+	}
+
+	/* CHALLENGES */
+
+	.challenge-list {
+		max-width: 1000px;
+		margin-top: 45px;
+		border-top: 1px solid #26372d;
+	}
+
+	.challenge {
+		display: grid;
+		grid-template-columns: 70px 1fr;
+		gap: 20px;
+		padding: 30px 0;
+		border-bottom: 1px solid #26372d;
+	}
+
+	.challenge-number {
+		color: #b8f35a;
+		padding-top: 5px;
+	}
+
+	.challenge h3 {
+		font-size: 18px;
+		margin-bottom: 10px;
+	}
+
+	.challenge p {
+		color: #899a8e;
+		font-size: 14px;
+		line-height: 1.8;
+		max-width: 700px;
+	}
+
+	/* FUTURE */
+
+	.future-section {
+		margin-top: 50px;
+		padding: 65px;
+		border: 1px solid #2b4032;
+		border-radius: 14px;
+		background:
+			radial-gradient(
+				ellipse at top right,
+				#19281b 0%,
+				#101a15 45%,
+				#0d1712 100%
+			);
+	}
+
+	.future-section > p {
+		max-width: 750px;
+		color: #9ba9a0;
+		font-size: 17px;
+		line-height: 1.9;
+	}
+
+	.future-status {
+		display: inline-flex;
+		align-items: center;
+		gap: 10px;
+		margin-top: 30px;
+		color: #b8f35a;
+		border: 1px solid #334b2c;
+		background: #17241a;
+		border-radius: 50px;
+		padding: 12px 16px;
+	}
+
+	.future-status .dot {
+		width: 6px;
+		height: 6px;
+	}
+
+	/* END */
+
+	.project-end {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 30px;
+		padding: 65px 0 20px;
+		margin-top: 70px;
+		border-top: 1px solid #26352d;
+	}
+
+	.project-end h3 {
+		font-size: 30px;
+		margin-top: 15px;
+	}
+
+	.back-button {
+		display: inline-flex;
+		align-items: center;
+		gap: 25px;
+		padding: 16px 20px;
+		border: 1px solid #334b2c;
+		border-radius: 5px;
+		text-decoration: none;
+		color: #b8f35a !important;
+		transition: background 0.2s ease;
+	}
+
+	.back-button:hover {
+		background: #17241a;
+	}
+
+	.back-button span {
+		font-size: 20px;
+	}
+
+	/* RESPONSIVE */
+
+	@media (max-width: 1000px) {
+		.workflow-grid {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+
+		.tech-layout {
+			grid-template-columns: 1fr;
+			gap: 30px;
+		}
+	}
+
+	@media (max-width: 700px) {
+		.project-page {
+			padding: 45px 6% 80px;
+		}
+
+		.back-link {
+			margin-bottom: 45px;
+		}
+
+		.project-hero {
+			padding-bottom: 55px;
+		}
+
+		.project-hero h1 {
+			font-size: clamp(48px, 12vw, 75px);
+			letter-spacing: -3px;
+		}
+
+		.hero-description {
+			font-size: 16px;
+		}
+
+		.terminal-body {
+			padding: 20px;
+			font-size: 12px;
+		}
+
+		.terminal-caption {
+			font-size: 9px;
+		}
+
+		.content-section,
+		.workflow-section,
+		.tech-section {
+			padding: 50px 0;
+		}
+
+		.workflow-grid {
+			grid-template-columns: 1fr;
+		}
+
+		.workflow-card {
+			min-height: auto;
+		}
+
+		.feature-grid {
+			grid-template-columns: 1fr;
+		}
+
+		.tech-list > div {
+			grid-template-columns: 35px 1fr;
+		}
+
+		.tech-list small {
+			grid-column: 2;
+		}
+
+		.future-section {
+			padding: 30px 22px;
+		}
+
+		.project-end {
+			flex-direction: column;
+			align-items: flex-start;
+		}
+
+		.project-end h3 {
+			font-size: 25px;
+		}
+
+		.challenge {
+			grid-template-columns: 45px 1fr;
+			gap: 10px;
+		}
+	}
+
+/* ==============================
+   PROJECT OVERVIEW
+================================ */
+
+.project-overview {
+	display: grid;
+	grid-template-columns: 0.9fr 1.1fr;
+	gap: 100px;
+	padding: 120px 0;
+	border-top: 1px solid #26352d;
+	margin-top: 40px;
+}
+
+.overview-intro {
+	max-width: 500px;
+}
+
+.section-label {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	font-family: monospace;
+	font-size: 12px;
+	letter-spacing: 1.5px;
+	color: #93a69a;
+	margin-bottom: 30px;
+}
+
+.overview-intro h2 {
+	font-size: clamp(38px, 4vw, 62px);
+	line-height: 1.05;
+	letter-spacing: -2px;
+	margin: 0 0 25px;
+	color: #e7eee8;
+}
+
+.overview-intro h2 span {
+	color: #b8f35a;
+}
+
+.overview-intro > p {
+	font-size: 17px;
+	line-height: 1.9;
+	color: #9ba9a0;
+}
+
+.overview-content {
+	display: flex;
+	flex-direction: column;
+}
+
+.overview-block {
+	padding: 28px 0;
+	border-bottom: 1px solid #26352d;
+}
+
+.overview-block:first-child {
+	border-top: 1px solid #26352d;
+}
+
+.overview-number {
+	font-family: monospace;
+	font-size: 11px;
+	letter-spacing: 1.5px;
+	color: #8b9d90;
+}
+
+.overview-block h3 {
+	font-size: 23px;
+	margin: 15px 0 10px;
+	color: #e7eee8;
+	letter-spacing: -0.5px;
+}
+
+.overview-block p {
+	max-width: 600px;
+	font-size: 15px;
+	line-height: 1.8;
+	color: #9ba9a0;
+	margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+	.project-overview {
+		grid-template-columns: 1fr;
+		gap: 50px;
+		padding: 80px 0;
+	}
+}
+
+@media (max-width: 600px) {
+	.project-overview {
+		padding: 60px 0;
+	}
+
+	.overview-intro h2 {
+		font-size: 42px;
+	}
+
+	.overview-block h3 {
+		font-size: 21px;
+	}
+}
+
+
+	/* PROJECT OVERVIEW */
+	.project-overview {
+		display: grid;
+		grid-template-columns: 0.9fr 1.1fr;
+		gap: 100px;
+		padding: 75px 0;
+		border-top: 1px solid #26352d;
+	}
+	.overview-intro { max-width: 500px; }
+	.overview-intro h2 {
+		font-size: clamp(38px, 4vw, 62px);
+		line-height: 1.05;
+		letter-spacing: -2px;
+		margin: 0 0 25px;
+	}
+	.overview-intro h2 span { color: #b8f35a !important; display: inline; }
+	.overview-intro > p { font-size: 17px; line-height: 1.9; color: #9ba9a0; }
+	.overview-content { display: flex; flex-direction: column; }
+	.overview-block { padding: 28px 0; border-bottom: 1px solid #26352d; }
+	.overview-block:first-child { border-top: 1px solid #26352d; }
+	.overview-number { font-family: monospace; font-size: 11px; letter-spacing: 1.5px; color: #8b9d90; }
+	.overview-block h3 { font-size: 23px; margin: 15px 0 10px; letter-spacing: -0.5px; }
+	.overview-block p { max-width: 600px; font-size: 15px; line-height: 1.8; color: #9ba9a0; margin: 0; }
+	@media (max-width: 850px) {
+		.project-overview { grid-template-columns: 1fr; gap: 50px; padding: 60px 0; }
+	}
+	@media (max-width: 600px) {
+		.overview-intro h2 { font-size: 42px; }
+		.overview-block h3 { font-size: 21px; }
+	}
+
+</style>

@@ -1,0 +1,828 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={`Projects | ${SITE_TITLE}`} description={SITE_DESCRIPTION} />
+	</head>
+
+	<body>
+		<Header />
+
+		<main class="projects-page">
+
+			<!-- INTRO -->
+			<section class="intro">
+				<div class="eyebrow">
+					<span class="dot"></span>
+					THE WORKBENCH
+				</div>
+
+				<h1>
+					Things I've<br />
+					<span>been building.</span>
+				</h1>
+
+				<p class="intro-text">
+					Projects, experiments and ideas brought to life.
+					Some finished, some ongoing, some probably held together
+					with coffee and questionable decisions.
+				</p>
+			</section>
+
+			<!-- PROJECTS HEADER -->
+			<div class="section-heading">
+				<h2>Selected projects</h2>
+				<span>01 — 03</span>
+			</div>
+
+			<!-- PROJECT CARDS -->
+			<div class="project-grid">
+
+				<!-- PROJECT 1 -->
+				<a href="/Projects/euc-provisioning" class="project-card">
+
+					<div class="card-top">
+						<span class="project-number">PROJECT_001</span>
+						<span class="status">
+							<span class="dot"></span>
+							IN PROGRESS
+						</span>
+					</div>
+
+					<div class="visual visual-terminal">
+						<div class="terminal-window">
+
+							<div class="terminal-header">
+								<span></span>
+								<span></span>
+								<span></span>
+								<small>provisioning.ps1</small>
+							</div>
+
+							<div class="terminal-content">
+								<p><span class="green">PS&gt;</span> Initialising build sequence...</p>
+								<p><span class="green">✓</span> Device identification</p>
+								<p><span class="green">✓</span> Hostname configuration</p>
+								<p><span class="green">✓</span> System updates</p>
+								<p><span class="green">✓</span> Driver automation</p>
+								<p class="cursor-line">
+									<span class="green">PS&gt;</span>
+									<span class="cursor"></span>
+								</p>
+							</div>
+
+						</div>
+					</div>
+
+					<div class="card-bottom">
+						<div>
+							<h3>EUC Provisioning Tool</h3>
+							<p>PowerShell · Windows · Automation</p>
+						</div>
+						<span class="arrow">↗</span>
+					</div>
+
+				</a>
+
+				<!-- PROJECT 2 -->
+				<a href="#build-tracker" class="project-card">
+
+					<div class="card-top">
+						<span class="project-number">PROJECT_002</span>
+						<span class="status planning">BUILDING</span>
+					</div>
+
+					<div class="visual visual-dashboard">
+						<div class="dashboard">
+
+							<div class="dash-label">BUILD ACTIVITY</div>
+
+							<div class="dash-number">
+								128 <small>devices</small>
+							</div>
+
+							<div class="bars">
+								<span style="height: 35%"></span>
+								<span style="height: 65%"></span>
+								<span style="height: 45%"></span>
+								<span style="height: 85%"></span>
+								<span style="height: 55%"></span>
+								<span style="height: 100%"></span>
+								<span style="height: 70%"></span>
+							</div>
+
+							<div class="dash-footer">WEEKLY OVERVIEW</div>
+
+						</div>
+					</div>
+
+					<div class="card-bottom">
+						<div>
+							<h3>Build Tracker</h3>
+							<p>Power BI · Data · Visualisation</p>
+						</div>
+						<span class="arrow">↗</span>
+					</div>
+
+				</a>
+
+				<!-- PROJECT 3 -->
+				<a href="#homelab" class="project-card">
+
+					<div class="card-top">
+						<span class="project-number">PROJECT_003</span>
+						<span class="status planning">EXPLORING</span>
+					</div>
+
+					<div class="visual visual-network">
+						<div class="network">
+
+							<div class="node main-node">N</div>
+
+							<div class="connection c1"></div>
+							<div class="connection c2"></div>
+							<div class="connection c3"></div>
+
+							<div class="node n1">NAS</div>
+							<div class="node n2">VM</div>
+							<div class="node n3">NET</div>
+
+						</div>
+					</div>
+
+					<div class="card-bottom">
+						<div>
+							<h3>Home Lab</h3>
+							<p>Networking · Self-hosting · Learning</p>
+						</div>
+						<span class="arrow">↗</span>
+					</div>
+
+				</a>
+
+			</div>
+
+			<!-- PROJECT 1 DETAILS -->
+			<section class="project-details" id="provisioning">
+
+				<div class="detail-label">
+					<span class="dot"></span>
+					PROJECT SPOTLIGHT
+				</div>
+
+				<h2>EUC Provisioning Tool</h2>
+
+				<p class="detail-description">
+					Exploring how repetitive laptop provisioning tasks can be
+					automated using PowerShell — from device naming and system
+					updates to driver installation and post-build checks.
+				</p>
+
+				<div class="detail-grid">
+
+					<div>
+						<span class="detail-heading">OBJECTIVE</span>
+						<p>
+							Reduce manual steps and create a more consistent,
+							repeatable laptop build process.
+						</p>
+					</div>
+
+					<div>
+						<span class="detail-heading">BUILT WITH</span>
+						<p>
+							PowerShell, Windows, Dell Command Update
+							and scripting.
+						</p>
+					</div>
+
+					<div>
+						<span class="detail-heading">STATUS</span>
+						<p>
+							<span class="dot"></span>
+							Actively experimenting
+						</p>
+					</div>
+
+				</div>
+
+				<div class="tags">
+					<span>POWERSHELL</span>
+					<span>AUTOMATION</span>
+					<span>WINDOWS</span>
+					<span>EUC</span>
+				</div>
+
+			</section>
+
+			<!-- PROJECT 2 DETAILS -->
+			<section class="project-details secondary-detail" id="build-tracker">
+
+				<div class="detail-label">PROJECT_002</div>
+
+				<h2>Helping Hands Build Tracker</h2>
+
+				<p class="detail-description">
+					A concept for tracking laptop builds, identifying trends
+					and visualising workload across a team using data and
+					dashboards.
+				</p>
+
+				<div class="tags">
+					<span>POWER BI</span>
+					<span>MICROSOFT LISTS</span>
+					<span>PROCESS IMPROVEMENT</span>
+				</div>
+
+			</section>
+
+			<!-- PROJECT 3 DETAILS -->
+			<section class="project-details secondary-detail" id="homelab">
+
+				<div class="detail-label">PROJECT_003</div>
+
+				<h2>Home Lab</h2>
+
+				<p class="detail-description">
+					A future playground for networking, virtualisation,
+					self-hosted services and learning how different systems
+					fit together.
+				</p>
+
+				<div class="tags">
+					<span>NETWORKING</span>
+					<span>HOMELAB</span>
+					<span>SELF-HOSTING</span>
+				</div>
+
+			</section>
+
+			<!-- BOTTOM NOTE -->
+			<div class="bottom-note">
+				<span class="dot"></span>
+				MORE PROJECTS WILL FIND THEIR WAY HERE.
+			</div>
+
+		</main>
+
+		<Footer />
+	</body>
+</html>
+
+<style>
+	/* ==============================
+	   PAGE FOUNDATION
+	================================ */
+
+	:global(body) {
+		background: #0a100e !important;
+		color: #e7eee8 !important;
+	}
+
+	.projects-page {
+		max-width: 1560px;
+		margin: 0 auto;
+		padding: 100px 5.5% 120px;
+		color: #e7eee8;
+	}
+
+	/* ==============================
+	   INTRO
+	================================ */
+
+	.intro {
+		max-width: 900px;
+		margin-bottom: 100px;
+	}
+
+	.eyebrow,
+	.project-number,
+	.status,
+	.section-heading > span,
+	.detail-label,
+	.detail-heading,
+	.tags,
+	.bottom-note {
+		font-family: monospace;
+		letter-spacing: 1.5px;
+		font-size: 12px;
+	}
+
+	.eyebrow,
+	.detail-label {
+		color: #93a69a;
+		display: flex;
+		align-items: center;
+		gap: 12px;
+	}
+
+	.dot {
+		display: inline-block;
+		width: 8px;
+		height: 8px;
+		background: #b8f35a;
+		border-radius: 50%;
+		box-shadow: 0 0 12px #b8f35a44;
+		flex-shrink: 0;
+	}
+
+	.projects-page h1 {
+		font-size: clamp(55px, 7vw, 100px);
+		line-height: 0.98;
+		letter-spacing: -5px;
+		margin: 35px 0;
+		font-weight: 700;
+		color: #e7eee8 !important;
+	}
+
+	.projects-page h1 span {
+		color: #b8f35a !important;
+	}
+
+	.intro-text {
+		color: #9ba9a0;
+		font-size: 18px;
+		line-height: 1.9;
+		max-width: 650px;
+	}
+
+	/* ==============================
+	   SECTION HEADING
+	================================ */
+
+	.section-heading {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		border-bottom: 1px solid #26352d;
+		padding-bottom: 20px;
+		margin-bottom: 30px;
+	}
+
+	.section-heading h2 {
+		font-size: 25px;
+		margin: 0;
+		color: #e7eee8;
+	}
+
+	.section-heading > span {
+		color: #6f8175;
+	}
+
+	/* ==============================
+	   PROJECT GRID
+	================================ */
+
+	.project-grid {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 22px;
+	}
+
+	.project-card {
+		display: flex;
+		flex-direction: column;
+		text-decoration: none;
+		color: inherit !important;
+		background: #101a15;
+		border: 1px solid #26372d;
+		border-radius: 14px;
+		padding: 24px;
+		min-width: 0;
+		transition: transform 0.25s ease, border-color 0.25s ease;
+	}
+
+	.project-card:hover {
+		transform: translateY(-5px);
+		border-color: #8bb94a;
+	}
+
+	.card-top {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 10px;
+	}
+
+	.project-number {
+		color: #73877a;
+	}
+
+	.status {
+		color: #b8f35a;
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		white-space: nowrap;
+	}
+
+	.status .dot {
+		width: 6px;
+		height: 6px;
+	}
+
+	.status.planning {
+		color: #9ba9a0;
+	}
+
+	.status.planning .dot {
+		background: #718078;
+		box-shadow: none;
+	}
+
+	/* ==============================
+	   PROJECT VISUALS
+	================================ */
+
+	.visual {
+		height: 230px;
+		margin: 24px 0;
+		border-radius: 8px;
+		border: 1px solid #26372d;
+		background: #0a110e;
+		overflow: hidden;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	/* TERMINAL */
+
+	.visual-terminal {
+		background: radial-gradient(ellipse at center, #14251a, #0a110e);
+	}
+
+	.terminal-window {
+		width: 90%;
+		background: #0d1712;
+		border: 1px solid #2b4032;
+		border-radius: 9px;
+		overflow: hidden;
+		box-shadow: 0 20px 60px #0005;
+	}
+
+	.terminal-header {
+		height: 38px;
+		background: #15231a;
+		border-bottom: 1px solid #293b2e;
+		display: flex;
+		align-items: center;
+		gap: 7px;
+		padding: 0 13px;
+	}
+
+	.terminal-header > span {
+		width: 8px;
+		height: 8px;
+		background: #4b5c50;
+		border-radius: 50%;
+	}
+
+	.terminal-header small {
+		color: #7e9384;
+		font-family: monospace;
+		margin-left: 10px;
+		font-size: 10px;
+	}
+
+	.terminal-content {
+		padding: 12px 15px;
+		font-family: monospace;
+		font-size: 11px;
+		color: #95a99a;
+		line-height: 1.8;
+	}
+
+	.terminal-content p {
+		margin: 3px 0;
+	}
+
+	.green {
+		color: #b8f35a;
+	}
+
+	.cursor {
+		display: inline-block;
+		width: 7px;
+		height: 13px;
+		background: #b8f35a;
+		vertical-align: middle;
+		animation: blink 1s infinite;
+	}
+
+	@keyframes blink {
+		50% {
+			opacity: 0;
+		}
+	}
+
+	/* BUILD TRACKER DASHBOARD */
+
+	.visual-dashboard {
+		background: radial-gradient(ellipse at center, #182b1d, #0a110e);
+	}
+
+	.dashboard {
+		width: 80%;
+		border: 1px solid #294331;
+		border-radius: 9px;
+		padding: 18px;
+		background: #101b14;
+	}
+
+	.dash-label,
+	.dash-footer {
+		font-family: monospace;
+		color: #7e9384;
+		font-size: 10px;
+		letter-spacing: 1px;
+	}
+
+	.dash-number {
+		font-size: 32px;
+		font-weight: bold;
+		margin: 12px 0;
+		color: #e7eee8;
+	}
+
+	.dash-number small {
+		font-size: 12px;
+		color: #829488;
+		font-weight: normal;
+	}
+
+	.bars {
+		height: 65px;
+		display: flex;
+		align-items: end;
+		gap: 8px;
+		margin: 10px 0 18px;
+	}
+
+	.bars span {
+		flex: 1;
+		background: #9ed84d;
+		opacity: 0.8;
+		border-radius: 3px 3px 0 0;
+	}
+
+	/* HOME LAB NETWORK */
+
+	.visual-network {
+		background: radial-gradient(ellipse at center, #183122, #0a110e);
+	}
+
+	.network {
+		width: 250px;
+		height: 180px;
+		position: relative;
+	}
+
+	.node {
+		position: absolute;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border: 1px solid #557345;
+		background: #14241a;
+		color: #b8f35a;
+		font-family: monospace;
+		border-radius: 7px;
+		z-index: 2;
+	}
+
+	.main-node {
+		width: 55px;
+		height: 55px;
+		left: 98px;
+		top: 15px;
+		font-size: 20px;
+		border-radius: 50%;
+		box-shadow: 0 0 30px #b8f35a20;
+	}
+
+	.n1,
+	.n2,
+	.n3 {
+		width: 55px;
+		height: 38px;
+		top: 125px;
+		color: #8da393;
+	}
+
+	.n1 {
+		left: 5px;
+	}
+
+	.n2 {
+		left: 98px;
+	}
+
+	.n3 {
+		right: 5px;
+	}
+
+	.connection {
+		position: absolute;
+		height: 1px;
+		background: #536d42;
+		transform-origin: left;
+		top: 72px;
+		left: 125px;
+		width: 100px;
+	}
+
+	.c1 {
+		transform: rotate(135deg);
+	}
+
+	.c2 {
+		transform: rotate(90deg);
+		width: 55px;
+	}
+
+	.c3 {
+		transform: rotate(45deg);
+	}
+
+	/* ==============================
+	   CARD BOTTOM
+	================================ */
+
+	.card-bottom {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 15px;
+		margin-top: auto;
+	}
+
+	.card-bottom h3 {
+		font-size: 21px;
+		margin: 0 0 8px;
+		color: #e7eee8;
+		letter-spacing: -0.5px;
+	}
+
+	.card-bottom p {
+		font-family: monospace;
+		font-size: 11px;
+		color: #809187;
+		margin: 0;
+		line-height: 1.6;
+	}
+
+	.arrow {
+		color: #b8f35a;
+		font-size: 25px;
+		transition: transform 0.2s;
+		flex-shrink: 0;
+	}
+
+	.project-card:hover .arrow {
+		transform: translate(4px, -4px);
+	}
+
+	/* ==============================
+	   PROJECT DETAILS
+	================================ */
+
+	.project-details {
+		margin-top: 100px;
+		padding: 50px;
+		background: #101a14;
+		border: 1px solid #293a2e;
+		border-radius: 14px;
+		scroll-margin-top: 40px;
+	}
+
+	.project-details h2 {
+		font-size: clamp(30px, 4vw, 50px);
+		margin: 25px 0;
+		letter-spacing: -1.5px;
+		color: #e7eee8;
+	}
+
+	.detail-description {
+		color: #a0aea4;
+		font-size: 17px;
+		line-height: 1.8;
+		max-width: 750px;
+	}
+
+	.detail-grid {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 35px;
+		border-top: 1px solid #28382d;
+		border-bottom: 1px solid #28382d;
+		padding: 30px 0;
+		margin: 35px 0;
+	}
+
+	.detail-heading {
+		color: #75897b;
+	}
+
+	.detail-grid p {
+		color: #c1cdc4;
+		line-height: 1.7;
+		font-size: 14px;
+	}
+
+	.tags {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px;
+	}
+
+	.tags span {
+		color: #a8c786;
+		border: 1px solid #344a36;
+		padding: 8px 12px;
+		border-radius: 4px;
+		font-size: 10px;
+	}
+
+	.secondary-detail {
+		margin-top: 25px;
+		padding: 35px 45px;
+	}
+
+	.secondary-detail h2 {
+		font-size: 30px;
+	}
+
+	/* ==============================
+	   BOTTOM NOTE
+	================================ */
+
+	.bottom-note {
+		color: #6f8175;
+		display: flex;
+		align-items: center;
+		gap: 12px;
+		margin-top: 80px;
+	}
+
+	/* ==============================
+	   TABLET
+	================================ */
+
+	@media (max-width: 1000px) {
+		.project-grid {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+	}
+
+	/* ==============================
+	   MOBILE
+	================================ */
+
+	@media (max-width: 700px) {
+		.projects-page {
+			padding: 65px 6% 80px;
+		}
+
+		.intro {
+			margin-bottom: 60px;
+		}
+
+		.projects-page h1 {
+			letter-spacing: -2px;
+			font-size: clamp(45px, 12vw, 70px);
+		}
+
+		.project-grid {
+			grid-template-columns: 1fr;
+		}
+
+		.visual {
+			height: 240px;
+		}
+
+		.project-details {
+			padding: 25px;
+			margin-top: 60px;
+		}
+
+		.detail-grid {
+			grid-template-columns: 1fr;
+			gap: 15px;
+		}
+
+		.secondary-detail {
+			padding: 25px;
+		}
+
+		.card-bottom h3 {
+			font-size: 20px;
+		}
+	}
+</style>
