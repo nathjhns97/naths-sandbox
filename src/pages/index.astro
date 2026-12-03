@@ -3,17 +3,19 @@
 const projects = [
   {
     number: "01",
+    title: "EUC Application Installer",
+    description: "A USB-based PowerShell tool designed to make application installation during device builds quicker, more consistent and easier to track.",
+    tags: ["PowerShell", "Application Deployment", "USB"],
+    status: "IN PROGRESS",
+    href: "/Projects/euc-application-installer",
+  },
+  {
+    number: "02",
     title: "EUC Provisioning Toolkit",
     description: "Automating the repetitive parts of device provisioning with PowerShell, from device naming to post-build checks.",
     tags: ["PowerShell", "Windows", "Automation"],
     status: "IN PROGRESS",
-  },
-  {
-    number: "02",
-    title: "Helping Hands Build Tracker",
-    description: "Turning device build data into useful insights, trends and a clearer picture of our workflow.",
-    tags: ["Microsoft Lists", "Power BI", "Analytics"],
-    status: "EXPERIMENT",
+    href: "/Projects/euc-provisioning",
   },
   {
     number: "03",
@@ -21,6 +23,7 @@ const projects = [
     description: "Exploring web hosting, DNS, deployments and the possibilities of building things on the web.",
     tags: ["Cloudflare", "Web", "Learning"],
     status: "EXPLORING",
+    href: "/projects/",
   },
 ];
 
@@ -50,7 +53,7 @@ const notes = [
 
         <nav>
           <a class="active" href="/">Home</a>
-          <a href="#projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="#notes">Lab notes</a>
           <a href="#about">About</a>
         </nav>
@@ -72,7 +75,7 @@ const notes = [
               ideas and things I'm figuring out — one rabbit hole at a time.
             </p>
             <div class="hero-buttons">
-              <a href="#projects" class="button-primary">Explore my projects <span>↗</span></a>
+              <a href="/projects/" class="button-primary">Explore my projects <span>↗</span></a>
               <a href="#about" class="button-secondary">A little about me</a>
             </div>
           </div>
@@ -124,7 +127,7 @@ const notes = [
               <div class="section-label"><span>02</span> THE WORKBENCH</div>
               <h2>Things I'm <span>working on.</span></h2>
             </div>
-            <a class="view-all" href="#projects">ALL PROJECTS <span>↗</span></a>
+            <a class="view-all" href="/projects/">ALL PROJECTS <span>↗</span></a>
           </div>
 
           <div class="project-grid">
@@ -144,7 +147,7 @@ const notes = [
                 <div class="tag-list">
                   {project.tags.map((tag) => <span>{tag}</span>)}
                 </div>
-                <a class="project-link" href="#notes">EXPLORE PROJECT <span>↗</span></a>
+                <a class="project-link" href={project.href}>EXPLORE PROJECT <span>↗</span></a>
               </article>
             ))}
           </div>
@@ -210,7 +213,15 @@ const notes = [
     font-family: 'Manrope', sans-serif;
   }
   :global(a) { color: inherit; text-decoration: none; }
-  .site-shell { max-width: 1440px; margin: auto; overflow: hidden; }
+
+  /* Full-width homepage container */
+  .site-shell {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    overflow: hidden;
+  }
+
   .topbar {
     height: 82px; display: flex; align-items: center; justify-content: space-between;
     padding: 0 6%; border-bottom: 1px solid #26312d;
@@ -316,6 +327,7 @@ const notes = [
     .project-grid { grid-template-columns: 1fr 1fr; }
     .currently { grid-template-columns: 1fr; gap: 35px; }
   }
+
   @media (max-width: 600px) {
     .topbar { height: auto; min-height: 75px; flex-wrap: wrap; padding: 17px 5%; gap: 16px; }
     nav { gap: 20px; height: 35px; width: 100%; order: 3; }

@@ -1,0 +1,239 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Footer from '../../components/Footer.astro';
+import Header from '../../components/Header.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <BaseHead title={`EUC Application Installer | ${SITE_TITLE}`} description="A USB-based PowerShell toolkit for repeatable, verified application deployment in EUC device builds." />
+</head>
+<body>
+  <Header />
+  <main class="project-page">
+    <a href="/projects" class="back-link">← BACK TO PROJECTS</a>
+
+    <section class="hero">
+      <div class="eyebrow"><span class="dot"></span> PROJECT_SPOTLIGHT / 001</div>
+      <div class="status"><span class="dot"></span> WORKING PROTOTYPE · ACTIVE DEVELOPMENT</div>
+      <h1>EUC Application <span>Installer.</span></h1>
+      <p class="hero-copy">A portable PowerShell application deployment toolkit built to make repeatable EUC device setup quicker, more consistent and easier to verify. Designed to run directly from a dedicated USB drive, it brings package selection, unattended installation, detection and reporting into one engineer-friendly workflow.</p>
+      <div class="tags"><span>POWERSHELL</span><span>WINDOWS</span><span>USB DEPLOYMENT</span><span>UNATTENDED INSTALLS</span><span>INSTALL VERIFICATION</span></div>
+      <div class="hero-meta"><span>VERSION <b>1.1 PROTOTYPE</b></span><span>PLATFORM <b>WINDOWS</b></span><span>DELIVERY <b>PORTABLE USB</b></span></div>
+    </section>
+
+    <section class="terminal-section" aria-label="Illustrative installer workflow">
+      <div class="terminal">
+        <div class="terminal-header"><div class="window-dots"><i></i><i></i><i></i></div><span>Start-EUC-Installer.bat → Install-Applications.ps1</span><small>POWERSHELL</small></div>
+        <div class="terminal-body">
+          <p><b>PS&gt;</b> Start-EUC-Installer.bat</p>
+          <p class="muted">Locating EUC installer on removable drive...</p>
+          <p class="ok">[PASS] Installer files located</p>
+          <p class="ok">[PASS] Administrator permissions confirmed</p>
+          <p class="ok">[PASS] Application menu loaded</p>
+          <p class="muted">Select the applications required for this device...</p>
+          <p class="prompt"><b>PS&gt;</b> <span class="cursor"></span></p>
+        </div>
+      </div>
+      <div class="terminal-caption"><span>PORTABLE_INSTALLER_SESSION</span><span>ILLUSTRATIVE WORKFLOW</span></div>
+    </section>
+
+    <section class="content-section">
+      <div class="section-label">01 / THE PROBLEM TO SOLVE</div>
+      <div class="two-column">
+        <h2>Make repeat builds<br><span>less repetitive.</span></h2>
+        <p>In an EUC environment, engineers can spend a significant amount of time installing the same core applications across multiple devices. The aim of this project is to reduce repetitive manual steps without losing visibility of what was installed, what was already present and whether each installation completed successfully.</p>
+      </div>
+      <div class="callout-line"><span class="callout-mark">›</span><p>One portable toolkit. A consistent process. A clear result at the end of each run.</p></div>
+    </section>
+
+    <section class="content-section">
+      <div class="section-label">02 / THE ENGINEER WORKFLOW</div>
+      <h2>From USB to installation report.</h2>
+      <p class="section-intro">The prototype is designed around a simple launch-and-select process, with checks before and after installation.</p>
+      <div class="workflow-grid">
+        <article class="workflow-card"><span>01</span><h3>Connect & launch</h3><p>Connect the dedicated installer USB and run the batch launcher. The launcher locates the PowerShell script alongside it.</p></article>
+        <article class="workflow-card"><span>02</span><h3>Elevate</h3><p>Checks for administrator permissions and requests elevation through Windows UAC when required.</p></article>
+        <article class="workflow-card"><span>03</span><h3>Select packages</h3><p>Open the application menu and choose the software required for the device being prepared.</p></article>
+        <article class="workflow-card"><span>04</span><h3>Install quietly</h3><p>Runs supported packages using unattended or silent installation switches to reduce manual interaction.</p></article>
+        <article class="workflow-card"><span>05</span><h3>Detect & verify</h3><p>Checks whether the application is present and captures version information where the package detection supports it.</p></article>
+        <article class="workflow-card"><span>06</span><h3>Record results</h3><p>Tracks outcomes and installation durations, writes log information and prepares a completion summary.</p></article>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="section-label">03 / TOOLKIT STRUCTURE</div>
+      <h2>Organised for expansion.</h2>
+      <p class="section-intro">The USB layout separates application packages, configuration, scripts and run logs, making the toolkit easier to maintain as the library grows.</p>
+      <div class="file-layout">
+        <div class="tree-head"><span class="tree-icon">▣</span> TEST\ <small>64GB USB DRIVE</small></div>
+        <div class="tree-row"><span class="tree-icon folder">▰</span> Applications\</div>
+        <div class="tree-row indent"><span class="tree-icon folder">▰</span> Chrome\</div>
+        <div class="tree-row indent"><span class="tree-icon folder">▰</span> Adobe\</div>
+        <div class="tree-row indent"><span class="tree-icon folder">▰</span> Dell\</div>
+        <div class="tree-row indent"><span class="tree-icon folder">▰</span> HP\ <em>planned / under development</em></div>
+        <div class="tree-row indent"><span class="tree-icon folder">▰</span> Office\ <em>planned / under development</em></div>
+        <div class="tree-row"><span class="tree-icon folder">▰</span> Configuration\</div>
+        <div class="tree-row"><span class="tree-icon folder">▰</span> Logs\</div>
+        <div class="tree-row"><span class="tree-icon folder">▰</span> Scripts\</div>
+        <div class="tree-row indent"><span class="tree-icon script">PS</span> Install-Applications.ps1</div>
+        <div class="tree-row indent"><span class="tree-icon script">BAT</span> Start-EUC-Installer.bat</div>
+        <div class="tree-row indent"><span class="tree-icon script">PS</span> Test-ApplicationInstallers.ps1</div>
+      </div>
+      <p class="note">The USB volume used during the prototype work is labelled TEST. The folder structure shows the intended package organisation; not every application folder represents a completed or validated installer.</p>
+    </section>
+
+    <section class="content-section">
+      <div class="section-label">04 / IMPLEMENTED CAPABILITIES</div>
+      <h2>Built for practical deployment.</h2>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-icon">01</span><h3>USB auto-detection</h3><p>Finds the installer location on the removable drive rather than relying on a fixed drive letter.</p><b class="state done">IMPLEMENTED</b></article>
+        <article class="feature-card"><span class="feature-icon">02</span><h3>Admin validation</h3><p>Checks permissions and the launcher can request elevation through UAC.</p><b class="state done">TESTED</b></article>
+        <article class="feature-card"><span class="feature-icon">03</span><h3>Batch launcher</h3><p>A simple double-click entry point starts the PowerShell installer and applies a process-scoped execution-policy bypass.</p><b class="state done">TESTED</b></article>
+        <article class="feature-card"><span class="feature-icon">04</span><h3>Application menu</h3><p>Provides a menu-driven way to select which supported applications should be installed.</p><b class="state done">IMPLEMENTED</b></article>
+        <article class="feature-card"><span class="feature-icon">05</span><h3>Silent deployment</h3><p>Runs the tested Chrome and Adobe packages without requiring the engineer to step through their normal setup wizards.</p><b class="state done">TESTED</b></article>
+        <article class="feature-card"><span class="feature-icon">06</span><h3>Install detection</h3><p>Checks application presence and can identify installed versions for the supported package definitions.</p><b class="state done">TESTED</b></article>
+        <article class="feature-card"><span class="feature-icon">07</span><h3>Repeat-run handling</h3><p>A second run correctly recognised the tested applications as already installed and skipped them.</p><b class="state done">TESTED</b></article>
+        <article class="feature-card"><span class="feature-icon">08</span><h3>Logs & run summary</h3><p>Captures installation outcomes and timings, with a final summary of installed, skipped and failed packages.</p><b class="state done">TESTED</b></article>
+      </div>
+    </section>
+
+    <section class="test-section">
+      <div class="section-label">05 / VALIDATION RESULTS</div>
+      <h2>A successful clean-install run.</h2>
+      <p class="section-copy">The recorded prototype test installed Chrome and Adobe Acrobat Reader successfully. A repeat run also passed, recognising both applications and skipping them rather than reinstalling. These results apply to the tested packages and device setup only.</p>
+      <div class="test-results">
+        <div class="test-result"><div><span class="result-dot"></span><div><strong>Google Chrome</strong><small>Version 158.0.8127.108</small></div></div><b>INSTALLED · 30 SEC</b></div>
+        <div class="test-result"><div><span class="result-dot"></span><div><strong>Adobe Acrobat Reader (64-bit)</strong><small>Version 26.003.22110</small></div></div><b>INSTALLED · 1M 54S</b></div>
+        <div class="test-total">
+          <div><strong>2</strong><span>successful installs</span></div>
+          <div><strong>0</strong><span>failed installs</span></div>
+          <div><strong>0</strong><span>skipped on clean run</span></div>
+          <div><strong>2m 33s</strong><span>total recorded time</span></div>
+        </div>
+        <div class="repeat-note"><span>✓</span><p><strong>Repeat-run check passed.</strong> Both applications were detected as already installed and skipped on the subsequent run.</p></div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="section-label">06 / PACKAGE DEVELOPMENT</div>
+      <h2>Building beyond the first two apps.</h2>
+      <div class="package-table">
+        <div class="package-row table-head"><span>PACKAGE AREA</span><span>PROJECT POSITION</span><span>DETAIL</span></div>
+        <div class="package-row"><strong>Google Chrome</strong><b class="state done">TESTED</b><p>Silent installation and version detection validated in the clean-install test.</p></div>
+        <div class="package-row"><strong>Adobe Acrobat Reader</strong><b class="state done">TESTED</b><p>64-bit package installed successfully and was detected on the repeat run.</p></div>
+        <div class="package-row"><strong>Dell</strong><b class="state progress">MODULE WORK</b><p>Dell package/module work has been exercised end-to-end; broader device and package validation remains part of development.</p></div>
+        <div class="package-row"><strong>HP</strong><b class="state pending">PENDING</b><p>HP package integration remains to be completed and validated.</p></div>
+        <div class="package-row"><strong>Microsoft 365 Apps</strong><b class="state pending">PENDING</b><p>Office deployment is not yet configured or tested. The existing work USB setup and XML configuration need to be reviewed before integration.</p></div>
+      </div>
+      <p class="note">Microsoft 365 Apps for enterprise, 64-bit, English (United Kingdom), is the intended Office configuration under investigation. Teams installation behaviour also needs to be checked as part of that work.</p>
+    </section>
+
+    <section class="content-section">
+      <div class="section-label">07 / ENGINEERING CONSIDERATIONS</div>
+      <h2>Designed with the build bench in mind.</h2>
+      <div class="two-column detail-columns">
+        <div><h3>Portable by design</h3><p>The toolkit is intended to be carried on a dedicated USB drive and used across suitable Windows build devices. USB detection avoids depending on a hard-coded drive letter.</p></div>
+        <div><h3>Controlled elevation</h3><p>The launcher uses Windows elevation and a process-scoped execution-policy bypass for the installer session, rather than requiring a machine-wide execution-policy change.</p></div>
+        <div><h3>Repeatability</h3><p>Application detection helps prevent unnecessary repeat installations and provides a clearer outcome when the installer is run again.</p></div>
+        <div><h3>Visibility</h3><p>Logs, elapsed times and a final status summary give the engineer more information than a sequence of standalone installer windows.</p></div>
+      </div>
+    </section>
+
+    <section class="future-section">
+      <div class="section-label">08 / NEXT DEVELOPMENT MILESTONES</div>
+      <h2>From working prototype to team-ready tool.</h2>
+      <div class="milestone-list">
+        <div><span>01</span><p><strong>Complete the Office investigation</strong><br>Review the existing work USB Office configuration, XML and Teams behaviour before adding Microsoft 365 Apps as a supported menu option.</p><em>UP NEXT</em></div>
+        <div><span>02</span><p><strong>Add Office to the application workflow</strong><br>Integrate the selected Office deployment approach and test it independently and as part of a combined application run.</p><em>PLANNED</em></div>
+        <div><span>03</span><p><strong>Expand package validation</strong><br>Complete HP integration and broaden testing across supported packages, clean installs and repeat runs.</p><em>PLANNED</em></div>
+        <div><span>04</span><p><strong>Harden error handling</strong><br>Test failed installs, missing packages, interrupted runs and other recovery scenarios before treating the tool as production-ready.</p><em>PLANNED</em></div>
+        <div><span>05</span><p><strong>Prepare engineer documentation</strong><br>Create a practical usage guide and technical notes covering USB preparation, launch, package maintenance, logs and troubleshooting.</p><em>PLANNED</em></div>
+      </div>
+      <p class="scope-note">Future possibilities such as customer-specific profiles, a graphical interface, driver and update workflows, device renaming and wider build diagnostics are not part of the current tested prototype.</p>
+      <div class="status"><span class="dot"></span> ACTIVE DEVELOPMENT</div>
+    </section>
+
+    <section class="closing-panel">
+      <div class="section-label">PROJECT_OUTCOME</div>
+      <h2>A stronger foundation for repeatable device builds.</h2>
+      <p>The first prototype demonstrates that a portable PowerShell tool can install selected applications, verify what happened and report the outcome in a repeatable way. The next phase is focused on package coverage, deeper error testing and documentation for wider engineer use.</p>
+      <div class="closing-tags"><span>PORTABLE</span><span>MODULAR</span><span>VERIFIABLE</span><span>ENGINEER-FOCUSED</span></div>
+    </section>
+
+    <div class="project-end">
+      <div><span class="section-label">END_OF_PROJECT_001</span><h3>More tools. Better workflows.</h3></div>
+      <a href="/projects" class="back-button">Back to all projects <span>↗</span></a>
+    </div>
+  </main>
+  <Footer />
+</body>
+</html>
+
+<style>
+  :global(body){background:#0a100e!important;color:#e7eee8!important}
+  .project-page{max-width:1450px;margin:0 auto;padding:70px 6% 120px}
+  .project-page h1,.project-page h2,.project-page h3{color:#e7eee8!important}
+  .back-link{display:inline-flex;gap:12px;align-items:center;margin-bottom:65px;color:#8b9d91;text-decoration:none;font:12px monospace;letter-spacing:1.5px}
+  .back-link:hover,.back-button:hover{color:#b8f35a}
+  .eyebrow,.section-label,.status,.tags,.terminal-caption,.hero-meta{font-family:monospace;font-size:12px;letter-spacing:1.5px}
+  .eyebrow,.section-label{color:#8fa398}
+  .eyebrow,.status{display:flex;align-items:center;gap:10px}
+  .dot,.result-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#b8f35a;box-shadow:0 0 12px #b8f35a44;flex-shrink:0}
+  .hero{max-width:1100px;padding:20px 0 75px}
+  .status{color:#b8f35a;margin:28px 0 18px}
+  .hero h1{font-size:clamp(48px,7vw,88px);line-height:1.02;letter-spacing:-4px;margin:0 0 25px}
+  .hero h1 span,.two-column h2 span{color:#b8f35a!important}
+  .hero-copy{max-width:850px;color:#a4b1a8;font-size:19px;line-height:1.85}
+  .tags,.tech-tags,.closing-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .tags span,.tech-tags span,.closing-tags span{border:1px solid #2b4032;padding:9px 12px;border-radius:4px;color:#a4bd87}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:28px;margin-top:30px;color:#708477;font-size:10px}
+  .hero-meta b{color:#d2e1d5;font-weight:500}
+  .terminal-section{margin:0 0 95px}
+  .terminal{max-width:1050px;overflow:hidden;border:1px solid #2b4032;border-radius:12px;background:#0d1712;box-shadow:0 20px 80px #0003}
+  .terminal-header{min-height:52px;display:flex;align-items:center;gap:16px;padding:0 20px;background:#14221a;border-bottom:1px solid #293b2e;color:#849889;font:12px monospace}
+  .window-dots{display:flex;gap:7px}.window-dots i{width:9px;height:9px;border-radius:50%;background:#526357}
+  .terminal-header small{margin-left:auto;color:#607567;letter-spacing:1px}
+  .terminal-body{padding:25px 30px;color:#9aafa0;font:13px/2 monospace}
+  .terminal-body p{margin:0 0 5px}.terminal-body b,.ok{color:#b8f35a}.muted{color:#778b7d}
+  .prompt{margin-top:15px!important}.cursor{display:inline-block;width:8px;height:15px;background:#b8f35a;vertical-align:middle;animation:blink 1s step-end infinite}
+  @keyframes blink{50%{opacity:0}}
+  .terminal-caption{max-width:1050px;display:flex;justify-content:space-between;margin-top:13px;color:#65796c;font-size:10px}
+  .content-section,.test-section{padding:70px 0;border-top:1px solid #26352d}
+  .section-label{margin-bottom:24px}
+  .two-column{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}
+  .two-column h2,.content-section>h2,.test-section h2,.future-section h2,.closing-panel h2{font-size:clamp(30px,4vw,48px);line-height:1.15;letter-spacing:-1.5px;margin:0}
+  .two-column p,.section-copy,.section-intro{color:#9ba9a0;font-size:16px;line-height:1.85;margin:0}
+  .section-intro{max-width:780px;margin-top:17px}
+  .callout-line{display:flex;gap:16px;align-items:center;margin-top:40px;padding:20px 24px;border-left:2px solid #b8f35a;background:#101a14}
+  .callout-mark{color:#b8f35a;font:26px monospace}.callout-line p{margin:0;color:#d3dfd5;font-size:15px}
+  .workflow-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:32px}
+  .workflow-card{padding:23px;border:1px solid #293a2e;border-radius:10px;background:#101a14;min-height:190px}
+  .workflow-card>span,.feature-icon{color:#b8f35a;font:12px monospace}
+  .workflow-card h3{margin:24px 0 10px;font-size:20px}
+  .workflow-card p,.feature-card p{color:#9ba9a0;font-size:14px;line-height:1.75;margin:0}
+  .file-layout{max-width:820px;margin-top:30px;padding:24px 28px;border:1px solid #293a2e;border-radius:10px;background:#0d1712;font:13px/1.8 monospace;color:#c8d6cb}
+  .tree-head{padding-bottom:14px;margin-bottom:10px;border-bottom:1px solid #293a2e;color:#e4eee6}.tree-head small{float:right;color:#72877a;font-size:10px}
+  .tree-row{padding:4px 0}.tree-row.indent{padding-left:30px}.tree-icon{display:inline-block;width:28px;color:#b8f35a}.tree-icon.folder{color:#a6bf84}.tree-icon.script{color:#83b6a0;font-size:10px}.tree-row em{margin-left:10px;color:#788b7f;font-size:10px;font-style:normal}
+  .feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:32px}
+  .feature-card{position:relative;padding:23px;border:1px solid #293a2e;border-radius:10px;background:#101a14;min-height:175px}
+  .feature-card h3{margin:18px 0 9px;font-size:19px}.state{display:inline-block;font:10px monospace;letter-spacing:1px;font-style:normal}.feature-card .state{margin-top:18px}
+  .state.done{color:#b8f35a}.state.progress{color:#d8bd75}.state.pending{color:#87978c}
+  .note,.scope-note{margin-top:22px;color:#718378;font-size:13px;line-height:1.7}
+  .test-section{padding:55px 35px;border:1px solid #293a2e;border-radius:12px;background:#101a14}
+  .test-section .section-copy{max-width:850px;margin-top:18px}
+  .test-results{margin-top:30px;border-top:1px solid #293a2e}
+  .test-result{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 0;border-bottom:1px solid #293a2e;color:#dce6de}
+  .test-result>div{display:flex;align-items:center;gap:12px}.test-result>div div{display:flex;flex-direction:column;gap:5px}.test-result small{color:#829488;font:11px monospace}
+  .test-result>b{color:#b8f35a;font:11px monospace;text-align:right}
+  .test-total{display:flex;flex-wrap:wrap;gap:40px;padding:28px 0}.test-total div{display:flex;flex-direction:column;gap:5px}.test-total strong{color:#e7eee8;font-size:27px}.test-total span{color:#829488;font:10px monospace;text-transform:uppercase;letter-spacing:1px}
+  .repeat-note{display:flex;gap:13px;align-items:flex-start;padding:16px;border:1px solid #304734;border-radius:7px;background:#0d1712}.repeat-note>span{color:#b8f35a}.repeat-note p{margin:0;color:#9ba9a0;font-size:13px;line-height:1.7}.repeat-note strong{color:#e7eee8}
+  .package-table{margin-top:30px;border-top:1px solid #293a2e}.package-row{display:grid;grid-template-columns:1.1fr .8fr 2fr;gap:20px;align-items:center;padding:18px 10px;border-bottom:1px solid #293a2e}.package-row strong{color:#e2ece4;font-size:14px}.package-row p{margin:0;color:#9ba9a0;font-size:13px;line-height:1.65}.table-head{color:#73877a;font:10px monospace;letter-spacing:1px}.detail-columns{margin-top:32px;row-gap:35px}.detail-columns h3{font-size:18px;margin:0 0 10px}.detail-columns p{font-size:14px}
+  .future-section{padding:75px 0;border-top:1px solid #26352d;max-width:1000px}.future-section>p{color:#9ba9a0;font-size:16px;line-height:1.85}
+  .milestone-list{margin-top:30px;border-top:1px solid #293a2e}.milestone-list>div{display:grid;grid-template-columns:45px 1fr auto;gap:18px;align-items:start;padding:20px 0;border-bottom:1px solid #293a2e}.milestone-list>div>span{color:#b8f35a;font:12px monospace;padding-top:3px}.milestone-list p{margin:0;color:#9ba9a0;font-size:14px;line-height:1.75}.milestone-list strong{color:#e4eee6}.milestone-list em{color:#89998e;font:10px monospace;font-style:normal;letter-spacing:1px;padding-top:4px}
+  .future-section .status{margin-top:30px}.closing-panel{padding:45px;border:1px solid #304734;border-radius:12px;background:linear-gradient(135deg,#101b14,#0c1410)}.closing-panel h2{max-width:780px}.closing-panel>p{max-width:820px;color:#9ba9a0;font-size:15px;line-height:1.85;margin:18px 0 0}
+  .project-end{display:flex;justify-content:space-between;align-items:center;gap:25px;padding-top:35px;margin-top:75px;border-top:1px solid #26352d}.project-end h3{margin:12px 0 0;font-size:24px}.back-button{color:#dce6de;text-decoration:none;font-size:14px}.back-button span{color:#b8f35a;margin-left:8px}
+  @media(max-width:900px){.workflow-grid{grid-template-columns:repeat(2,1fr)}.two-column{grid-template-columns:1fr;gap:20px}.package-row{grid-template-columns:1fr .8fr}.package-row p{grid-column:1/-1}}
+  @media(max-width:650px){.project-page{padding:55px 6% 80px}.back-link{margin-bottom:45px}.hero h1{letter-spacing:-2px}.workflow-grid,.feature-grid{grid-template-columns:1fr}.test-section{padding:35px 22px}.test-total{gap:25px}.project-end{align-items:flex-start;flex-direction:column}.terminal-body{padding:20px;font-size:11px}.terminal-header{font-size:10px;gap:9px}.terminal-header small{display:none}.hero-meta{gap:13px;flex-direction:column}.package-row{grid-template-columns:1fr auto;gap:9px}.package-row p{grid-column:1/-1}.milestone-list>div{grid-template-columns:30px 1fr}.milestone-list em{grid-column:2}.closing-panel{padding:28px 22px}.tree-row em{display:block;margin-left:28px}}
+</style>
